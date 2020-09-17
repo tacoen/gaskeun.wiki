@@ -1,4 +1,4 @@
-### Will Fix the sass Sourcemapping
+### Will Fix the Sass Sourcemapping
 
 File: \user\plugins\gantry5\src\classes\Gantry\Component\Stylesheet\ScssCompiler.php
 
