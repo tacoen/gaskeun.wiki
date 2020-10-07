@@ -4,7 +4,7 @@ Gaskeun is Grav Gantry 5 Theme for your new website. Base on Hydrogen, the defau
 Gaskeun loaded with more options.
 
 <div class='fit'>
-<img src='thumbnail.jpg' alt='Gasken!'>
+<img src='../thumbnail.jpg' alt='Gasken!'>
 </div>
 
 <div class='images'>
