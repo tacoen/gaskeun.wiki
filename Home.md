@@ -3,15 +3,8 @@
 Gaskeun is Grav Gantry 5 Theme for your new website. Base on Hydrogen, the default Gantry 5 theme.
 Gaskeun loaded with more options.
 
-<div class='fit'>
-<img src='../thumbnail.jpg' alt='Gasken!'>
-</div>
+<img src='bucket/screenshoot.png' alt='Gasken!'>
 
-<div class='images'>
-<img src='admin/preset/default.png' height='160'>
-<img src='admin/preset/nocolor.png' height='160'>
-<img src='admin/preset/slate.png' height='160'>
-</div>
 
 ## Key Features
 
@@ -33,27 +26,27 @@ Gaskeun loaded with more options.
 ### Color Tools 
 
 #### Instant Preview
-<img src='admin/bucket/preview.png'>
+<img src='bucket/preview.png'>
 
 #### Color Alternated Tools
-<img src='admin/bucket/opt.png'>
+<img src='bucket/opt.png'>
 
 ### CSS/SASS Modules
-<img src='admin/bucket/opt2.PNG'>
+<img src='bucket/opt2.png'>
 
 ### Varitions Bind
-<img src='admin/bucket/opt3.PNG'>
+<img src='bucket/opt3.png'>
 
 ### Floats
 
-<img src='admin/bucket/floats.png'>
+<img src='bucket/floats.png'>
 
 Floats('#g-floats') avaliable as sections, or when you use 'ga-floats' as CSS Classess.  
 Floats section is basicly a zero width and height sections, so every block inside floats section should use `position: fixed` or `position: absolute`
 
 ### Owner information
 
-<img src='admin/bucket/theme-options.png'>
+<img src='bucket/theme-options.png'>
 
 To lock the *owner information*, open `blueprint.yaml` on your theme folder, set `readonly` to `true` under `owner` field
 
